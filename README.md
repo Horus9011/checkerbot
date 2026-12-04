@@ -1,0 +1,2 @@
+# checkerbot
+CHECKER BOT MADE WITH PYTHON
